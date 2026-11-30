@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-29T13:38:24+00:00",
+  "generated_at_utc": "2026-11-30T15:53:19+00:00",
   "source": {
     "dataset_url": "https://opendata.euskadi.eus/catalogo/-/contrataciones-administrativas-de-los-ultimos-dias/",
     "source_url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
-    "source_updated_at": "2026-11-29",
-    "downloaded_at_utc": "2026-11-29T13:38:22.782851+00:00",
-    "snapshot_sha256": "22e7d7cef61317b548b66f48f975777306aad8877c4c1484658df54d70cf5820",
+    "source_updated_at": "2026-11-30",
+    "downloaded_at_utc": "2026-11-30T15:53:18.222254+00:00",
+    "snapshot_sha256": "52b38393b13f5b8dd171a6d2330ba60bc263ad081c2fff2cd7d37d17110083c1",
     "freshness_status": "reciente",
     "record_count": 536
   },
   "summary": {
     "notice_count": 536,
-    "distinct_organizations": 112,
-    "distinct_publication_dates": 48,
-    "deadlines_before_source_update_day": 6
+    "distinct_organizations": 111,
+    "distinct_publication_dates": 49,
+    "deadlines_before_source_update_day": 4
   },
   "field_completeness": {
     "contratacion_fecha_de_publicacion_documento": {
@@ -112,15 +112,15 @@
     },
     {
       "date": "2026-10-26",
-      "notice_count": 2
+      "notice_count": 1
     },
     {
       "date": "2026-10-27",
-      "notice_count": 5
+      "notice_count": 3
     },
     {
       "date": "2026-10-28",
-      "notice_count": 4
+      "notice_count": 3
     },
     {
       "date": "2026-10-29",
@@ -241,6 +241,10 @@
     {
       "date": "2026-11-27",
       "notice_count": 35
+    },
+    {
+      "date": "2026-11-29",
+      "notice_count": 4
     }
   ],
   "top_organizations": [
@@ -258,7 +262,7 @@
     },
     {
       "organization": "Junta de Gobierno Local",
-      "notice_count": 37
+      "notice_count": 38
     },
     {
       "organization": "Pleno",
@@ -286,6 +290,16 @@
     }
   ],
   "activity_by_organization": [
+    {
+      "organization": "Alacladía",
+      "notice_count": 1,
+      "activity_by_date": [
+        {
+          "date": "2026-11-29",
+          "notice_count": 1
+        }
+      ]
+    },
     {
       "organization": "Alcadía",
       "notice_count": 1,
@@ -419,16 +433,6 @@
         {
           "date": "2026-11-23",
           "notice_count": 3
-        }
-      ]
-    },
-    {
-      "organization": "Alcalde/sa",
-      "notice_count": 1,
-      "activity_by_date": [
-        {
-          "date": "2026-10-26",
-          "notice_count": 1
         }
       ]
     },
@@ -577,16 +581,6 @@
         {
           "date": "2026-11-27",
           "notice_count": 1
-        }
-      ]
-    },
-    {
-      "organization": "Asamblea General",
-      "notice_count": 2,
-      "activity_by_date": [
-        {
-          "date": "2026-10-27",
-          "notice_count": 2
         }
       ]
     },
@@ -1896,7 +1890,7 @@
     },
     {
       "organization": "Junta de Gobierno Local",
-      "notice_count": 37,
+      "notice_count": 38,
       "activity_by_date": [
         {
           "date": "2026-09-22",
@@ -1969,6 +1963,10 @@
         {
           "date": "2026-11-27",
           "notice_count": 6
+        },
+        {
+          "date": "2026-11-29",
+          "notice_count": 1
         }
       ]
     },
@@ -2096,10 +2094,14 @@
     },
     {
       "organization": "Pleno Municipal",
-      "notice_count": 1,
+      "notice_count": 2,
       "activity_by_date": [
         {
           "date": "2026-11-05",
+          "notice_count": 1
+        },
+        {
+          "date": "2026-11-29",
           "notice_count": 1
         }
       ]
@@ -2172,12 +2174,8 @@
     },
     {
       "organization": "Presidente del Consejo de Administración",
-      "notice_count": 2,
+      "notice_count": 1,
       "activity_by_date": [
-        {
-          "date": "2026-10-28",
-          "notice_count": 1
-        },
         {
           "date": "2026-11-19",
           "notice_count": 1
@@ -2214,7 +2212,7 @@
     },
     {
       "organization": "Subdirector General",
-      "notice_count": 5,
+      "notice_count": 6,
       "activity_by_date": [
         {
           "date": "2026-11-17",
@@ -2234,6 +2232,10 @@
         },
         {
           "date": "2026-11-27",
+          "notice_count": 1
+        },
+        {
+          "date": "2026-11-29",
           "notice_count": 1
         }
       ]
