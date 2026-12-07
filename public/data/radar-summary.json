@@ -1,43 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-06T13:46:51+00:00",
+  "generated_at_utc": "2026-12-07T15:52:39+00:00",
   "source": {
     "dataset_url": "https://opendata.euskadi.eus/catalogo/-/contrataciones-administrativas-de-los-ultimos-dias/",
     "source_url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
-    "source_updated_at": "2026-12-06",
-    "downloaded_at_utc": "2026-12-06T13:46:49.303007+00:00",
-    "snapshot_sha256": "20bc20ceea8e99d8e392fea9ee611515ffe6c45c89324c1a11d8fe745ea64c29",
+    "source_updated_at": "2026-12-07",
+    "downloaded_at_utc": "2026-12-07T15:52:36.599735+00:00",
+    "snapshot_sha256": "4ccc72911537b8b7380217fa185d4c5109286a08da11784239780c0eb4df90b2",
     "freshness_status": "reciente",
-    "record_count": 473
+    "record_count": 474
   },
   "summary": {
-    "notice_count": 473,
+    "notice_count": 474,
     "distinct_organizations": 102,
-    "distinct_publication_dates": 39,
-    "deadlines_before_source_update_day": 6
+    "distinct_publication_dates": 40,
+    "deadlines_before_source_update_day": 5
   },
   "field_completeness": {
     "contratacion_fecha_de_publicacion_documento": {
       "observed_field": "contratacion_fecha_de_publicacion_documento",
       "available": true,
-      "total_records": 473,
-      "non_empty_records": 473,
+      "total_records": 474,
+      "non_empty_records": 474,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     },
     "contratacion_organo_contratacion": {
       "observed_field": "contratacion_organo_contratacion",
       "available": true,
-      "total_records": 473,
-      "non_empty_records": 472,
+      "total_records": 474,
+      "non_empty_records": 473,
       "missing_or_empty_records": 1,
       "completeness_percent": 99.8
     },
     "contratacion_fecha_limite_presentacion": {
       "observed_field": "contratacion_fecha_limite_presentacion",
       "available": true,
-      "total_records": 473,
-      "non_empty_records": 473,
+      "total_records": 474,
+      "non_empty_records": 474,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     }
@@ -84,7 +84,7 @@
     },
     {
       "date": "2026-11-04",
-      "notice_count": 4
+      "notice_count": 3
     },
     {
       "date": "2026-11-05",
@@ -205,6 +205,10 @@
     {
       "date": "2026-12-05",
       "notice_count": 1
+    },
+    {
+      "date": "2026-12-06",
+      "notice_count": 2
     }
   ],
   "top_organizations": [
@@ -218,7 +222,7 @@
     },
     {
       "organization": "Junta de Gobierno Local",
-      "notice_count": 34
+      "notice_count": 35
     },
     {
       "organization": "Director Gerente",
@@ -230,7 +234,7 @@
     },
     {
       "organization": "Pleno",
-      "notice_count": 21
+      "notice_count": 20
     },
     {
       "organization": "Director General",
@@ -1502,7 +1506,7 @@
     },
     {
       "organization": "Director/a General de EITB",
-      "notice_count": 5,
+      "notice_count": 6,
       "activity_by_date": [
         {
           "date": "2026-11-19",
@@ -1522,6 +1526,10 @@
         },
         {
           "date": "2026-12-03",
+          "notice_count": 1
+        },
+        {
+          "date": "2026-12-06",
           "notice_count": 1
         }
       ]
@@ -1742,7 +1750,7 @@
     },
     {
       "organization": "Junta de Gobierno Local",
-      "notice_count": 34,
+      "notice_count": 35,
       "activity_by_date": [
         {
           "date": "2026-11-04",
@@ -1815,6 +1823,10 @@
         {
           "date": "2026-12-04",
           "notice_count": 3
+        },
+        {
+          "date": "2026-12-06",
+          "notice_count": 1
         }
       ]
     },
@@ -1858,12 +1870,8 @@
     },
     {
       "organization": "Pleno",
-      "notice_count": 21,
+      "notice_count": 20,
       "activity_by_date": [
-        {
-          "date": "2026-11-04",
-          "notice_count": 1
-        },
         {
           "date": "2026-11-05",
           "notice_count": 1
