@@ -1,43 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T19:54:32+00:00",
+  "generated_at_utc": "2026-12-13T19:19:18+00:00",
   "source": {
     "dataset_url": "https://opendata.euskadi.eus/catalogo/-/contrataciones-administrativas-de-los-ultimos-dias/",
     "source_url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
-    "source_updated_at": "2026-12-12",
-    "downloaded_at_utc": "2026-12-12T19:54:30.714314+00:00",
-    "snapshot_sha256": "61d5c4dbce8ceee5460f514dde110d92d8ca0f9bc2e6d89eba651ccafb78f043",
+    "source_updated_at": "2026-12-13",
+    "downloaded_at_utc": "2026-12-13T19:19:16.699420+00:00",
+    "snapshot_sha256": "0f71ba6f6e521b4ceec921d1dc92b0af7f452c9f6f51a922dad60f6f74ab9a92",
     "freshness_status": "reciente",
-    "record_count": 404
+    "record_count": 391
   },
   "summary": {
-    "notice_count": 404,
-    "distinct_organizations": 98,
+    "notice_count": 391,
+    "distinct_organizations": 97,
     "distinct_publication_dates": 39,
-    "deadlines_before_source_update_day": 19
+    "deadlines_before_source_update_day": 6
   },
   "field_completeness": {
     "contratacion_fecha_de_publicacion_documento": {
       "observed_field": "contratacion_fecha_de_publicacion_documento",
       "available": true,
-      "total_records": 404,
-      "non_empty_records": 404,
+      "total_records": 391,
+      "non_empty_records": 391,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     },
     "contratacion_organo_contratacion": {
       "observed_field": "contratacion_organo_contratacion",
       "available": true,
-      "total_records": 404,
-      "non_empty_records": 403,
+      "total_records": 391,
+      "non_empty_records": 390,
       "missing_or_empty_records": 1,
-      "completeness_percent": 99.8
+      "completeness_percent": 99.7
     },
     "contratacion_fecha_limite_presentacion": {
       "observed_field": "contratacion_fecha_limite_presentacion",
       "available": true,
-      "total_records": 404,
-      "non_empty_records": 404,
+      "total_records": 391,
+      "non_empty_records": 391,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     }
@@ -84,7 +84,7 @@
     },
     {
       "date": "2026-11-09",
-      "notice_count": 2
+      "notice_count": 1
     },
     {
       "date": "2026-11-10",
@@ -96,7 +96,7 @@
     },
     {
       "date": "2026-11-13",
-      "notice_count": 4
+      "notice_count": 3
     },
     {
       "date": "2026-11-14",
@@ -112,7 +112,7 @@
     },
     {
       "date": "2026-11-17",
-      "notice_count": 8
+      "notice_count": 7
     },
     {
       "date": "2026-11-18",
@@ -120,11 +120,11 @@
     },
     {
       "date": "2026-11-19",
-      "notice_count": 8
+      "notice_count": 7
     },
     {
       "date": "2026-11-20",
-      "notice_count": 20
+      "notice_count": 19
     },
     {
       "date": "2026-11-21",
@@ -136,19 +136,19 @@
     },
     {
       "date": "2026-11-23",
-      "notice_count": 11
+      "notice_count": 10
     },
     {
       "date": "2026-11-24",
-      "notice_count": 17
+      "notice_count": 16
     },
     {
       "date": "2026-11-25",
-      "notice_count": 14
+      "notice_count": 11
     },
     {
       "date": "2026-11-26",
-      "notice_count": 27
+      "notice_count": 24
     },
     {
       "date": "2026-11-27",
@@ -209,20 +209,20 @@
   ],
   "top_organizations": [
     {
-      "organization": "Alcaldía",
-      "notice_count": 41
-    },
-    {
       "organization": "Alcalde",
       "notice_count": 39
     },
     {
+      "organization": "Alcaldía",
+      "notice_count": 37
+    },
+    {
       "organization": "Junta de Gobierno Local",
-      "notice_count": 28
+      "notice_count": 27
     },
     {
       "organization": "Consejo de Administración",
-      "notice_count": 22
+      "notice_count": 21
     },
     {
       "organization": "Director Gerente",
@@ -230,7 +230,7 @@
     },
     {
       "organization": "Pleno",
-      "notice_count": 18
+      "notice_count": 16
     },
     {
       "organization": "Director General",
@@ -356,12 +356,8 @@
     },
     {
       "organization": "Alcalde-Presidente",
-      "notice_count": 2,
+      "notice_count": 1,
       "activity_by_date": [
-        {
-          "date": "2026-11-19",
-          "notice_count": 1
-        },
         {
           "date": "2026-12-09",
           "notice_count": 1
@@ -370,14 +366,10 @@
     },
     {
       "organization": "Alcaldesa",
-      "notice_count": 6,
+      "notice_count": 5,
       "activity_by_date": [
         {
           "date": "2026-11-21",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-26",
           "notice_count": 1
         },
         {
@@ -418,7 +410,7 @@
     },
     {
       "organization": "Alcaldía",
-      "notice_count": 41,
+      "notice_count": 37,
       "activity_by_date": [
         {
           "date": "2026-11-16",
@@ -426,7 +418,7 @@
         },
         {
           "date": "2026-11-17",
-          "notice_count": 2
+          "notice_count": 1
         },
         {
           "date": "2026-11-18",
@@ -441,12 +433,8 @@
           "notice_count": 1
         },
         {
-          "date": "2026-11-23",
-          "notice_count": 1
-        },
-        {
           "date": "2026-11-24",
-          "notice_count": 2
+          "notice_count": 1
         },
         {
           "date": "2026-11-25",
@@ -454,7 +442,7 @@
         },
         {
           "date": "2026-11-26",
-          "notice_count": 5
+          "notice_count": 4
         },
         {
           "date": "2026-11-27",
@@ -520,16 +508,6 @@
       "activity_by_date": [
         {
           "date": "2026-12-09",
-          "notice_count": 1
-        }
-      ]
-    },
-    {
-      "organization": "Comisión de Gobierno",
-      "notice_count": 1,
-      "activity_by_date": [
-        {
-          "date": "2026-11-25",
           "notice_count": 1
         }
       ]
@@ -688,7 +666,7 @@
     },
     {
       "organization": "Consejo de Administración",
-      "notice_count": 22,
+      "notice_count": 21,
       "activity_by_date": [
         {
           "date": "2026-11-02",
@@ -708,10 +686,6 @@
         },
         {
           "date": "2026-11-20",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-25",
           "notice_count": 1
         },
         {
@@ -1202,7 +1176,7 @@
     },
     {
       "organization": "Director",
-      "notice_count": 6,
+      "notice_count": 5,
       "activity_by_date": [
         {
           "date": "2026-10-28",
@@ -1210,10 +1184,6 @@
         },
         {
           "date": "2026-11-23",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-25",
           "notice_count": 1
         },
         {
@@ -1570,14 +1540,10 @@
     },
     {
       "organization": "Gerente de la UPV/EHU",
-      "notice_count": 4,
+      "notice_count": 3,
       "activity_by_date": [
         {
           "date": "2026-11-19",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-20",
           "notice_count": 1
         },
         {
@@ -1666,7 +1632,7 @@
     },
     {
       "organization": "Junta de Gobierno Local",
-      "notice_count": 28,
+      "notice_count": 27,
       "activity_by_date": [
         {
           "date": "2026-11-06",
@@ -1698,10 +1664,6 @@
         },
         {
           "date": "2026-11-25",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-26",
           "notice_count": 1
         },
         {
@@ -1768,16 +1730,8 @@
     },
     {
       "organization": "Pleno",
-      "notice_count": 18,
+      "notice_count": 16,
       "activity_by_date": [
-        {
-          "date": "2026-11-09",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-13",
-          "notice_count": 1
-        },
         {
           "date": "2026-11-19",
           "notice_count": 1
