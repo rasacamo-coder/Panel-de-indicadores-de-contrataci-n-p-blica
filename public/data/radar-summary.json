@@ -1,43 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-13T19:19:18+00:00",
+  "generated_at_utc": "2026-12-14T21:19:07+00:00",
   "source": {
     "dataset_url": "https://opendata.euskadi.eus/catalogo/-/contrataciones-administrativas-de-los-ultimos-dias/",
     "source_url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
-    "source_updated_at": "2026-12-13",
-    "downloaded_at_utc": "2026-12-13T19:19:16.699420+00:00",
-    "snapshot_sha256": "0f71ba6f6e521b4ceec921d1dc92b0af7f452c9f6f51a922dad60f6f74ab9a92",
+    "source_updated_at": "2026-12-14",
+    "downloaded_at_utc": "2026-12-14T21:19:04.973139+00:00",
+    "snapshot_sha256": "50dd212e688286dc609cff56ecdfe5d890ae65aca9cb2f4f3bad8791e707f829",
     "freshness_status": "reciente",
-    "record_count": 391
+    "record_count": 399
   },
   "summary": {
-    "notice_count": 391,
-    "distinct_organizations": 97,
-    "distinct_publication_dates": 39,
-    "deadlines_before_source_update_day": 6
+    "notice_count": 399,
+    "distinct_organizations": 98,
+    "distinct_publication_dates": 40,
+    "deadlines_before_source_update_day": 7
   },
   "field_completeness": {
     "contratacion_fecha_de_publicacion_documento": {
       "observed_field": "contratacion_fecha_de_publicacion_documento",
       "available": true,
-      "total_records": 391,
-      "non_empty_records": 391,
+      "total_records": 399,
+      "non_empty_records": 399,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     },
     "contratacion_organo_contratacion": {
       "observed_field": "contratacion_organo_contratacion",
       "available": true,
-      "total_records": 391,
-      "non_empty_records": 390,
+      "total_records": 399,
+      "non_empty_records": 398,
       "missing_or_empty_records": 1,
       "completeness_percent": 99.7
     },
     "contratacion_fecha_limite_presentacion": {
       "observed_field": "contratacion_fecha_limite_presentacion",
       "available": true,
-      "total_records": 391,
-      "non_empty_records": 391,
+      "total_records": 399,
+      "non_empty_records": 399,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     }
@@ -205,12 +205,16 @@
     {
       "date": "2026-12-11",
       "notice_count": 25
+    },
+    {
+      "date": "2026-12-13",
+      "notice_count": 8
     }
   ],
   "top_organizations": [
     {
       "organization": "Alcalde",
-      "notice_count": 39
+      "notice_count": 41
     },
     {
       "organization": "Alcaldía",
@@ -242,7 +246,7 @@
     },
     {
       "organization": "Gerente",
-      "notice_count": 9
+      "notice_count": 10
     },
     {
       "organization": "Comisión Delegada en Materia de Contratación de ETS",
@@ -272,7 +276,7 @@
     },
     {
       "organization": "Alcalde",
-      "notice_count": 39,
+      "notice_count": 41,
       "activity_by_date": [
         {
           "date": "2026-11-06",
@@ -333,6 +337,10 @@
         {
           "date": "2026-12-11",
           "notice_count": 4
+        },
+        {
+          "date": "2026-12-13",
+          "notice_count": 2
         }
       ]
     },
@@ -1022,7 +1030,7 @@
     },
     {
       "organization": "Dirección de Gestión Económica",
-      "notice_count": 2,
+      "notice_count": 3,
       "activity_by_date": [
         {
           "date": "2026-12-02",
@@ -1030,6 +1038,10 @@
         },
         {
           "date": "2026-12-08",
+          "notice_count": 1
+        },
+        {
+          "date": "2026-12-13",
           "notice_count": 1
         }
       ]
@@ -1502,7 +1514,7 @@
     },
     {
       "organization": "Gerente",
-      "notice_count": 9,
+      "notice_count": 10,
       "activity_by_date": [
         {
           "date": "2026-11-17",
@@ -1534,6 +1546,10 @@
         },
         {
           "date": "2026-12-09",
+          "notice_count": 1
+        },
+        {
+          "date": "2026-12-13",
           "notice_count": 1
         }
       ]
@@ -1701,6 +1717,16 @@
       ]
     },
     {
+      "organization": "Junta Local Gobierno",
+      "notice_count": 1,
+      "activity_by_date": [
+        {
+          "date": "2026-12-13",
+          "notice_count": 1
+        }
+      ]
+    },
+    {
       "organization": "Junta Rectora",
       "notice_count": 1,
       "activity_by_date": [
@@ -1814,7 +1840,7 @@
     },
     {
       "organization": "Presidente",
-      "notice_count": 7,
+      "notice_count": 8,
       "activity_by_date": [
         {
           "date": "2026-11-23",
@@ -1842,6 +1868,10 @@
         },
         {
           "date": "2026-12-09",
+          "notice_count": 1
+        },
+        {
+          "date": "2026-12-13",
           "notice_count": 1
         }
       ]
@@ -1910,11 +1940,15 @@
     },
     {
       "organization": "Viceconsejera de Política Lingüística",
-      "notice_count": 1,
+      "notice_count": 3,
       "activity_by_date": [
         {
           "date": "2026-12-10",
           "notice_count": 1
+        },
+        {
+          "date": "2026-12-13",
+          "notice_count": 2
         }
       ]
     },
