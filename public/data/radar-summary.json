@@ -1,43 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T21:19:07+00:00",
+  "generated_at_utc": "2026-12-16T00:35:19+00:00",
   "source": {
     "dataset_url": "https://opendata.euskadi.eus/catalogo/-/contrataciones-administrativas-de-los-ultimos-dias/",
     "source_url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
-    "source_updated_at": "2026-12-14",
-    "downloaded_at_utc": "2026-12-14T21:19:04.973139+00:00",
-    "snapshot_sha256": "50dd212e688286dc609cff56ecdfe5d890ae65aca9cb2f4f3bad8791e707f829",
+    "source_updated_at": "2026-12-15",
+    "downloaded_at_utc": "2026-12-16T00:35:18.024028+00:00",
+    "snapshot_sha256": "5d22e0266f1b3a2f9e58904daae55158eadc75799364d21046e2b7439b0c9620",
     "freshness_status": "reciente",
-    "record_count": 399
+    "record_count": 378
   },
   "summary": {
-    "notice_count": 399,
-    "distinct_organizations": 98,
-    "distinct_publication_dates": 40,
-    "deadlines_before_source_update_day": 7
+    "notice_count": 378,
+    "distinct_organizations": 94,
+    "distinct_publication_dates": 38,
+    "deadlines_before_source_update_day": 16
   },
   "field_completeness": {
     "contratacion_fecha_de_publicacion_documento": {
       "observed_field": "contratacion_fecha_de_publicacion_documento",
       "available": true,
-      "total_records": 399,
-      "non_empty_records": 399,
+      "total_records": 378,
+      "non_empty_records": 378,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     },
     "contratacion_organo_contratacion": {
       "observed_field": "contratacion_organo_contratacion",
       "available": true,
-      "total_records": 399,
-      "non_empty_records": 398,
+      "total_records": 378,
+      "non_empty_records": 377,
       "missing_or_empty_records": 1,
       "completeness_percent": 99.7
     },
     "contratacion_fecha_limite_presentacion": {
       "observed_field": "contratacion_fecha_limite_presentacion",
       "available": true,
-      "total_records": 399,
-      "non_empty_records": 399,
+      "total_records": 378,
+      "non_empty_records": 378,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     }
@@ -51,14 +51,6 @@
   },
   "activity_by_date": [
     {
-      "date": "2026-09-17",
-      "notice_count": 1
-    },
-    {
-      "date": "2026-10-20",
-      "notice_count": 1
-    },
-    {
       "date": "2026-10-28",
       "notice_count": 1
     },
@@ -68,11 +60,11 @@
     },
     {
       "date": "2026-11-02",
-      "notice_count": 2
+      "notice_count": 1
     },
     {
       "date": "2026-11-03",
-      "notice_count": 2
+      "notice_count": 1
     },
     {
       "date": "2026-11-05",
@@ -80,7 +72,7 @@
     },
     {
       "date": "2026-11-06",
-      "notice_count": 3
+      "notice_count": 2
     },
     {
       "date": "2026-11-09",
@@ -92,10 +84,6 @@
     },
     {
       "date": "2026-11-12",
-      "notice_count": 6
-    },
-    {
-      "date": "2026-11-13",
       "notice_count": 3
     },
     {
@@ -108,11 +96,11 @@
     },
     {
       "date": "2026-11-16",
-      "notice_count": 7
+      "notice_count": 5
     },
     {
       "date": "2026-11-17",
-      "notice_count": 7
+      "notice_count": 6
     },
     {
       "date": "2026-11-18",
@@ -124,7 +112,7 @@
     },
     {
       "date": "2026-11-20",
-      "notice_count": 19
+      "notice_count": 18
     },
     {
       "date": "2026-11-21",
@@ -132,15 +120,15 @@
     },
     {
       "date": "2026-11-22",
-      "notice_count": 4
+      "notice_count": 3
     },
     {
       "date": "2026-11-23",
-      "notice_count": 10
+      "notice_count": 6
     },
     {
       "date": "2026-11-24",
-      "notice_count": 16
+      "notice_count": 10
     },
     {
       "date": "2026-11-25",
@@ -148,11 +136,11 @@
     },
     {
       "date": "2026-11-26",
-      "notice_count": 24
+      "notice_count": 17
     },
     {
       "date": "2026-11-27",
-      "notice_count": 34
+      "notice_count": 23
     },
     {
       "date": "2026-11-29",
@@ -160,7 +148,7 @@
     },
     {
       "date": "2026-11-30",
-      "notice_count": 11
+      "notice_count": 10
     },
     {
       "date": "2026-12-01",
@@ -209,47 +197,51 @@
     {
       "date": "2026-12-13",
       "notice_count": 8
+    },
+    {
+      "date": "2026-12-14",
+      "notice_count": 24
     }
   ],
   "top_organizations": [
     {
       "organization": "Alcalde",
-      "notice_count": 41
+      "notice_count": 45
     },
     {
       "organization": "Alcaldía",
-      "notice_count": 37
+      "notice_count": 33
     },
     {
       "organization": "Junta de Gobierno Local",
-      "notice_count": 27
-    },
-    {
-      "organization": "Consejo de Administración",
-      "notice_count": 21
+      "notice_count": 25
     },
     {
       "organization": "Director Gerente",
-      "notice_count": 21
+      "notice_count": 22
+    },
+    {
+      "organization": "Consejo de Administración",
+      "notice_count": 19
+    },
+    {
+      "organization": "Director General",
+      "notice_count": 16
     },
     {
       "organization": "Pleno",
       "notice_count": 16
     },
     {
-      "organization": "Director General",
-      "notice_count": 14
-    },
-    {
       "organization": "Dirección de Servicios",
-      "notice_count": 12
+      "notice_count": 11
     },
     {
       "organization": "Gerente",
-      "notice_count": 10
+      "notice_count": 11
     },
     {
-      "organization": "Comisión Delegada en Materia de Contratación de ETS",
+      "organization": "Presidente",
       "notice_count": 8
     }
   ],
@@ -276,15 +268,11 @@
     },
     {
       "organization": "Alcalde",
-      "notice_count": 41,
+      "notice_count": 45,
       "activity_by_date": [
         {
-          "date": "2026-11-06",
-          "notice_count": 1
-        },
-        {
           "date": "2026-11-12",
-          "notice_count": 2
+          "notice_count": 1
         },
         {
           "date": "2026-11-16",
@@ -296,15 +284,15 @@
         },
         {
           "date": "2026-11-24",
-          "notice_count": 5
-        },
-        {
-          "date": "2026-11-26",
           "notice_count": 2
         },
         {
+          "date": "2026-11-26",
+          "notice_count": 1
+        },
+        {
           "date": "2026-11-27",
-          "notice_count": 4
+          "notice_count": 3
         },
         {
           "date": "2026-11-30",
@@ -341,6 +329,10 @@
         {
           "date": "2026-12-13",
           "notice_count": 2
+        },
+        {
+          "date": "2026-12-14",
+          "notice_count": 11
         }
       ]
     },
@@ -374,14 +366,10 @@
     },
     {
       "organization": "Alcaldesa",
-      "notice_count": 5,
+      "notice_count": 4,
       "activity_by_date": [
         {
           "date": "2026-11-21",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-27",
           "notice_count": 1
         },
         {
@@ -400,12 +388,8 @@
     },
     {
       "organization": "Alcaldia",
-      "notice_count": 3,
+      "notice_count": 2,
       "activity_by_date": [
-        {
-          "date": "2026-11-24",
-          "notice_count": 1
-        },
         {
           "date": "2026-12-03",
           "notice_count": 1
@@ -418,11 +402,11 @@
     },
     {
       "organization": "Alcaldía",
-      "notice_count": 37,
+      "notice_count": 33,
       "activity_by_date": [
         {
           "date": "2026-11-16",
-          "notice_count": 3
+          "notice_count": 1
         },
         {
           "date": "2026-11-17",
@@ -437,10 +421,6 @@
           "notice_count": 1
         },
         {
-          "date": "2026-11-22",
-          "notice_count": 1
-        },
-        {
           "date": "2026-11-24",
           "notice_count": 1
         },
@@ -450,11 +430,11 @@
         },
         {
           "date": "2026-11-26",
-          "notice_count": 4
+          "notice_count": 3
         },
         {
           "date": "2026-11-27",
-          "notice_count": 5
+          "notice_count": 2
         },
         {
           "date": "2026-12-01",
@@ -479,6 +459,10 @@
         {
           "date": "2026-12-10",
           "notice_count": 5
+        },
+        {
+          "date": "2026-12-14",
+          "notice_count": 3
         }
       ]
     },
@@ -494,16 +478,8 @@
     },
     {
       "organization": "Ararteko",
-      "notice_count": 3,
+      "notice_count": 1,
       "activity_by_date": [
-        {
-          "date": "2026-11-23",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-27",
-          "notice_count": 1
-        },
         {
           "date": "2026-12-03",
           "notice_count": 1
@@ -522,12 +498,8 @@
     },
     {
       "organization": "Comisión Delegada en Materia de Contratación de ETS",
-      "notice_count": 8,
+      "notice_count": 7,
       "activity_by_date": [
-        {
-          "date": "2026-09-17",
-          "notice_count": 1
-        },
         {
           "date": "2026-11-20",
           "notice_count": 3
@@ -548,11 +520,11 @@
     },
     {
       "organization": "Concejal Delegado de Contratación",
-      "notice_count": 7,
+      "notice_count": 6,
       "activity_by_date": [
         {
           "date": "2026-11-27",
-          "notice_count": 2
+          "notice_count": 1
         },
         {
           "date": "2026-12-07",
@@ -561,20 +533,6 @@
         {
           "date": "2026-12-11",
           "notice_count": 2
-        }
-      ]
-    },
-    {
-      "organization": "Concejala Delegada del Departamento de Cultura y Educación",
-      "notice_count": 2,
-      "activity_by_date": [
-        {
-          "date": "2026-11-26",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-27",
-          "notice_count": 1
         }
       ]
     },
@@ -594,16 +552,6 @@
       "activity_by_date": [
         {
           "date": "2026-11-24",
-          "notice_count": 1
-        }
-      ]
-    },
-    {
-      "organization": "Concejala-Delegada del Departamento de Alcaldía y Relaciones Institucionales e igualdad",
-      "notice_count": 1,
-      "activity_by_date": [
-        {
-          "date": "2026-11-26",
           "notice_count": 1
         }
       ]
@@ -674,14 +622,10 @@
     },
     {
       "organization": "Consejo de Administración",
-      "notice_count": 21,
+      "notice_count": 19,
       "activity_by_date": [
         {
           "date": "2026-11-02",
-          "notice_count": 2
-        },
-        {
-          "date": "2026-11-12",
           "notice_count": 1
         },
         {
@@ -698,7 +642,7 @@
         },
         {
           "date": "2026-11-26",
-          "notice_count": 3
+          "notice_count": 2
         },
         {
           "date": "2026-12-01",
@@ -727,17 +671,17 @@
         {
           "date": "2026-12-11",
           "notice_count": 1
+        },
+        {
+          "date": "2026-12-14",
+          "notice_count": 1
         }
       ]
     },
     {
       "organization": "Consejo de administración",
-      "notice_count": 4,
+      "notice_count": 3,
       "activity_by_date": [
-        {
-          "date": "2026-11-23",
-          "notice_count": 1
-        },
         {
           "date": "2026-12-03",
           "notice_count": 1
@@ -781,31 +725,11 @@
       ]
     },
     {
-      "organization": "Consejo de Adminsitración",
-      "notice_count": 1,
-      "activity_by_date": [
-        {
-          "date": "2026-11-27",
-          "notice_count": 1
-        }
-      ]
-    },
-    {
       "organization": "Consejo de dirección",
       "notice_count": 1,
       "activity_by_date": [
         {
           "date": "2026-11-22",
-          "notice_count": 1
-        }
-      ]
-    },
-    {
-      "organization": "Consejo de Dirección de Viviendas Municipales de Bilbao",
-      "notice_count": 1,
-      "activity_by_date": [
-        {
-          "date": "2026-11-13",
           "notice_count": 1
         }
       ]
@@ -862,12 +786,8 @@
     },
     {
       "organization": "Diputada Foral de Transportes, Movilidad y Turismo",
-      "notice_count": 2,
+      "notice_count": 1,
       "activity_by_date": [
-        {
-          "date": "2026-11-27",
-          "notice_count": 1
-        },
         {
           "date": "2026-12-07",
           "notice_count": 1
@@ -1062,12 +982,8 @@
     },
     {
       "organization": "Dirección de Régimen Jurídico, Económico y Servicios Generales",
-      "notice_count": 2,
+      "notice_count": 1,
       "activity_by_date": [
-        {
-          "date": "2026-11-30",
-          "notice_count": 1
-        },
         {
           "date": "2026-12-04",
           "notice_count": 1
@@ -1076,7 +992,7 @@
     },
     {
       "organization": "Dirección de Servicios",
-      "notice_count": 12,
+      "notice_count": 11,
       "activity_by_date": [
         {
           "date": "2026-11-20",
@@ -1088,7 +1004,7 @@
         },
         {
           "date": "2026-11-26",
-          "notice_count": 2
+          "notice_count": 1
         },
         {
           "date": "2026-11-30",
@@ -1242,7 +1158,7 @@
     },
     {
       "organization": "Director General",
-      "notice_count": 14,
+      "notice_count": 16,
       "activity_by_date": [
         {
           "date": "2026-11-12",
@@ -1283,12 +1199,16 @@
         {
           "date": "2026-12-10",
           "notice_count": 2
+        },
+        {
+          "date": "2026-12-14",
+          "notice_count": 2
         }
       ]
     },
     {
       "organization": "Director general",
-      "notice_count": 2,
+      "notice_count": 3,
       "activity_by_date": [
         {
           "date": "2026-11-19",
@@ -1296,6 +1216,10 @@
         },
         {
           "date": "2026-12-10",
+          "notice_count": 1
+        },
+        {
+          "date": "2026-12-14",
           "notice_count": 1
         }
       ]
@@ -1330,7 +1254,7 @@
     },
     {
       "organization": "Director Gerente",
-      "notice_count": 21,
+      "notice_count": 22,
       "activity_by_date": [
         {
           "date": "2026-10-30",
@@ -1338,7 +1262,7 @@
         },
         {
           "date": "2026-11-03",
-          "notice_count": 2
+          "notice_count": 1
         },
         {
           "date": "2026-11-06",
@@ -1346,10 +1270,6 @@
         },
         {
           "date": "2026-11-10",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-12",
           "notice_count": 1
         },
         {
@@ -1383,6 +1303,10 @@
         {
           "date": "2026-12-08",
           "notice_count": 1
+        },
+        {
+          "date": "2026-12-14",
+          "notice_count": 3
         }
       ]
     },
@@ -1514,7 +1438,7 @@
     },
     {
       "organization": "Gerente",
-      "notice_count": 10,
+      "notice_count": 11,
       "activity_by_date": [
         {
           "date": "2026-11-17",
@@ -1550,6 +1474,10 @@
         },
         {
           "date": "2026-12-13",
+          "notice_count": 1
+        },
+        {
+          "date": "2026-12-14",
           "notice_count": 1
         }
       ]
@@ -1604,11 +1532,11 @@
     },
     {
       "organization": "Junta de Gobierno",
-      "notice_count": 6,
+      "notice_count": 5,
       "activity_by_date": [
         {
           "date": "2026-11-24",
-          "notice_count": 2
+          "notice_count": 1
         },
         {
           "date": "2026-11-27",
@@ -1630,12 +1558,8 @@
     },
     {
       "organization": "Junta de Gobierno de la Villa de Bilbao",
-      "notice_count": 4,
+      "notice_count": 3,
       "activity_by_date": [
-        {
-          "date": "2026-11-13",
-          "notice_count": 1
-        },
         {
           "date": "2026-11-26",
           "notice_count": 1
@@ -1648,7 +1572,7 @@
     },
     {
       "organization": "Junta de Gobierno Local",
-      "notice_count": 27,
+      "notice_count": 25,
       "activity_by_date": [
         {
           "date": "2026-11-06",
@@ -1667,16 +1591,8 @@
           "notice_count": 1
         },
         {
-          "date": "2026-11-20",
-          "notice_count": 1
-        },
-        {
           "date": "2026-11-22",
           "notice_count": 1
-        },
-        {
-          "date": "2026-11-23",
-          "notice_count": 2
         },
         {
           "date": "2026-11-25",
@@ -1713,6 +1629,10 @@
         {
           "date": "2026-12-11",
           "notice_count": 2
+        },
+        {
+          "date": "2026-12-14",
+          "notice_count": 1
         }
       ]
     },
@@ -1826,11 +1746,11 @@
     },
     {
       "organization": "Presidencia",
-      "notice_count": 3,
+      "notice_count": 2,
       "activity_by_date": [
         {
           "date": "2026-11-27",
-          "notice_count": 2
+          "notice_count": 1
         },
         {
           "date": "2026-12-10",
@@ -1888,12 +1808,8 @@
     },
     {
       "organization": "Secretaría General de Comunicación e Innovación Social",
-      "notice_count": 3,
+      "notice_count": 2,
       "activity_by_date": [
-        {
-          "date": "2026-11-13",
-          "notice_count": 1
-        },
         {
           "date": "2026-12-01",
           "notice_count": 1
@@ -1906,20 +1822,8 @@
     },
     {
       "organization": "Subdirector General",
-      "notice_count": 7,
+      "notice_count": 4,
       "activity_by_date": [
-        {
-          "date": "2026-11-17",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-24",
-          "notice_count": 1
-        },
-        {
-          "date": "2026-11-26",
-          "notice_count": 1
-        },
         {
           "date": "2026-11-27",
           "notice_count": 1
@@ -2001,16 +1905,16 @@
       "notice_count": 4,
       "activity_by_date": [
         {
-          "date": "2026-10-20",
-          "notice_count": 1
-        },
-        {
           "date": "2026-11-25",
           "notice_count": 1
         },
         {
           "date": "2026-12-11",
           "notice_count": 2
+        },
+        {
+          "date": "2026-12-14",
+          "notice_count": 1
         }
       ]
     }
