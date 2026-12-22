@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T12:06:28+00:00",
+  "generated_at_utc": "2026-12-22T11:52:43+00:00",
   "source": {
     "dataset_url": "https://opendata.euskadi.eus/catalogo/-/contrataciones-administrativas-de-los-ultimos-dias/",
     "source_url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
-    "source_updated_at": "2026-12-21",
-    "downloaded_at_utc": "2026-12-21T12:06:26.635856+00:00",
+    "source_updated_at": "2026-12-22",
+    "downloaded_at_utc": "2026-12-22T11:52:41.572292+00:00",
     "snapshot_sha256": "abfb26227a5fcd3f3e8875925a551a7b10d71ac424511fcf82c7cd4536af2b4f",
     "freshness_status": "reciente",
     "record_count": 374
@@ -14,7 +14,7 @@
     "notice_count": 374,
     "distinct_organizations": 91,
     "distinct_publication_dates": 41,
-    "deadlines_before_source_update_day": 7
+    "deadlines_before_source_update_day": 39
   },
   "field_completeness": {
     "contratacion_fecha_de_publicacion_documento": {
