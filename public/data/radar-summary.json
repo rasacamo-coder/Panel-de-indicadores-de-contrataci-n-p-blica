@@ -1,43 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T11:41:04+00:00",
+  "generated_at_utc": "2026-12-26T11:09:47+00:00",
   "source": {
     "dataset_url": "https://opendata.euskadi.eus/catalogo/-/contrataciones-administrativas-de-los-ultimos-dias/",
     "source_url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
-    "source_updated_at": "2026-12-25",
-    "downloaded_at_utc": "2026-12-25T11:41:02.416921+00:00",
-    "snapshot_sha256": "de9e653cf20eca2e524331fead763211e10e9ddfac403ee39b3c7729d939ad44",
+    "source_updated_at": "2026-12-26",
+    "downloaded_at_utc": "2026-12-26T11:09:45.055906+00:00",
+    "snapshot_sha256": "6729dffcdb7835971bc428ca337eccbea7428dce09fb7c01148c2ee7c1335ed5",
     "freshness_status": "reciente",
-    "record_count": 415
+    "record_count": 412
   },
   "summary": {
-    "notice_count": 415,
+    "notice_count": 412,
     "distinct_organizations": 91,
-    "distinct_publication_dates": 43,
-    "deadlines_before_source_update_day": 4
+    "distinct_publication_dates": 42,
+    "deadlines_before_source_update_day": 2
   },
   "field_completeness": {
     "contratacion_fecha_de_publicacion_documento": {
       "observed_field": "contratacion_fecha_de_publicacion_documento",
       "available": true,
-      "total_records": 415,
-      "non_empty_records": 415,
+      "total_records": 412,
+      "non_empty_records": 412,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     },
     "contratacion_organo_contratacion": {
       "observed_field": "contratacion_organo_contratacion",
       "available": true,
-      "total_records": 415,
-      "non_empty_records": 415,
+      "total_records": 412,
+      "non_empty_records": 412,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     },
     "contratacion_fecha_limite_presentacion": {
       "observed_field": "contratacion_fecha_limite_presentacion",
       "available": true,
-      "total_records": 415,
-      "non_empty_records": 415,
+      "total_records": 412,
+      "non_empty_records": 412,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     }
@@ -95,10 +95,6 @@
       "notice_count": 6
     },
     {
-      "date": "2026-11-21",
-      "notice_count": 1
-    },
-    {
       "date": "2026-11-22",
       "notice_count": 1
     },
@@ -144,7 +140,7 @@
     },
     {
       "date": "2026-12-04",
-      "notice_count": 13
+      "notice_count": 12
     },
     {
       "date": "2026-12-05",
@@ -168,7 +164,7 @@
     },
     {
       "date": "2026-12-10",
-      "notice_count": 24
+      "notice_count": 23
     },
     {
       "date": "2026-12-11",
@@ -234,7 +230,7 @@
     },
     {
       "organization": "Alcaldía",
-      "notice_count": 27
+      "notice_count": 25
     },
     {
       "organization": "Consejo de Administración",
@@ -402,12 +398,8 @@
     },
     {
       "organization": "Alcaldesa",
-      "notice_count": 4,
+      "notice_count": 3,
       "activity_by_date": [
-        {
-          "date": "2026-11-21",
-          "notice_count": 1
-        },
         {
           "date": "2026-11-30",
           "notice_count": 1
@@ -434,7 +426,7 @@
     },
     {
       "organization": "Alcaldía",
-      "notice_count": 27,
+      "notice_count": 25,
       "activity_by_date": [
         {
           "date": "2026-11-17",
@@ -445,16 +437,12 @@
           "notice_count": 1
         },
         {
-          "date": "2026-12-04",
-          "notice_count": 1
-        },
-        {
           "date": "2026-12-09",
           "notice_count": 2
         },
         {
           "date": "2026-12-10",
-          "notice_count": 5
+          "notice_count": 4
         },
         {
           "date": "2026-12-14",
