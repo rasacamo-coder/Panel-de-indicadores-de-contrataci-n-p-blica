@@ -1,43 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T11:09:47+00:00",
+  "generated_at_utc": "2026-12-27T11:18:37+00:00",
   "source": {
     "dataset_url": "https://opendata.euskadi.eus/catalogo/-/contrataciones-administrativas-de-los-ultimos-dias/",
     "source_url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
-    "source_updated_at": "2026-12-26",
-    "downloaded_at_utc": "2026-12-26T11:09:45.055906+00:00",
-    "snapshot_sha256": "6729dffcdb7835971bc428ca337eccbea7428dce09fb7c01148c2ee7c1335ed5",
+    "source_updated_at": "2026-12-27",
+    "downloaded_at_utc": "2026-12-27T11:18:35.271123+00:00",
+    "snapshot_sha256": "60649e5fba997f75824a17a5b269e60c053878a7e67d24d96237dd3ccdfc5f1a",
     "freshness_status": "reciente",
-    "record_count": 412
+    "record_count": 414
   },
   "summary": {
-    "notice_count": 412,
+    "notice_count": 414,
     "distinct_organizations": 91,
-    "distinct_publication_dates": 42,
+    "distinct_publication_dates": 43,
     "deadlines_before_source_update_day": 2
   },
   "field_completeness": {
     "contratacion_fecha_de_publicacion_documento": {
       "observed_field": "contratacion_fecha_de_publicacion_documento",
       "available": true,
-      "total_records": 412,
-      "non_empty_records": 412,
+      "total_records": 414,
+      "non_empty_records": 414,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     },
     "contratacion_organo_contratacion": {
       "observed_field": "contratacion_organo_contratacion",
       "available": true,
-      "total_records": 412,
-      "non_empty_records": 412,
+      "total_records": 414,
+      "non_empty_records": 414,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     },
     "contratacion_fecha_limite_presentacion": {
       "observed_field": "contratacion_fecha_limite_presentacion",
       "available": true,
-      "total_records": 412,
-      "non_empty_records": 412,
+      "total_records": 414,
+      "non_empty_records": 414,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     }
@@ -217,6 +217,10 @@
     {
       "date": "2026-12-24",
       "notice_count": 12
+    },
+    {
+      "date": "2026-12-26",
+      "notice_count": 2
     }
   ],
   "top_organizations": [
@@ -246,7 +250,7 @@
     },
     {
       "organization": "Pleno",
-      "notice_count": 18
+      "notice_count": 19
     },
     {
       "organization": "Dirección de Servicios",
@@ -532,7 +536,7 @@
     },
     {
       "organization": "Concejal Delegado de Contratación",
-      "notice_count": 4,
+      "notice_count": 5,
       "activity_by_date": [
         {
           "date": "2026-12-11",
@@ -544,6 +548,10 @@
         },
         {
           "date": "2026-12-18",
+          "notice_count": 1
+        },
+        {
+          "date": "2026-12-26",
           "notice_count": 1
         }
       ]
@@ -1692,7 +1700,7 @@
     },
     {
       "organization": "Pleno",
-      "notice_count": 18,
+      "notice_count": 19,
       "activity_by_date": [
         {
           "date": "2026-12-01",
@@ -1733,6 +1741,10 @@
         {
           "date": "2026-12-24",
           "notice_count": 2
+        },
+        {
+          "date": "2026-12-26",
+          "notice_count": 1
         }
       ]
     },
