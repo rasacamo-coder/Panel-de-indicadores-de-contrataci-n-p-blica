@@ -1,43 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-27T11:18:37+00:00",
+  "generated_at_utc": "2026-12-28T13:30:22+00:00",
   "source": {
     "dataset_url": "https://opendata.euskadi.eus/catalogo/-/contrataciones-administrativas-de-los-ultimos-dias/",
     "source_url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
-    "source_updated_at": "2026-12-27",
-    "downloaded_at_utc": "2026-12-27T11:18:35.271123+00:00",
-    "snapshot_sha256": "60649e5fba997f75824a17a5b269e60c053878a7e67d24d96237dd3ccdfc5f1a",
+    "source_updated_at": "2026-12-28",
+    "downloaded_at_utc": "2026-12-28T13:30:20.061852+00:00",
+    "snapshot_sha256": "5f556350237477671eb13f0b45c2d36d0ab52b5bceae6459898877007a91e727",
     "freshness_status": "reciente",
-    "record_count": 414
+    "record_count": 415
   },
   "summary": {
-    "notice_count": 414,
-    "distinct_organizations": 91,
-    "distinct_publication_dates": 43,
-    "deadlines_before_source_update_day": 2
+    "notice_count": 415,
+    "distinct_organizations": 92,
+    "distinct_publication_dates": 44,
+    "deadlines_before_source_update_day": 4
   },
   "field_completeness": {
     "contratacion_fecha_de_publicacion_documento": {
       "observed_field": "contratacion_fecha_de_publicacion_documento",
       "available": true,
-      "total_records": 414,
-      "non_empty_records": 414,
+      "total_records": 415,
+      "non_empty_records": 415,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     },
     "contratacion_organo_contratacion": {
       "observed_field": "contratacion_organo_contratacion",
       "available": true,
-      "total_records": 414,
-      "non_empty_records": 414,
+      "total_records": 415,
+      "non_empty_records": 415,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     },
     "contratacion_fecha_limite_presentacion": {
       "observed_field": "contratacion_fecha_limite_presentacion",
       "available": true,
-      "total_records": 414,
-      "non_empty_records": 414,
+      "total_records": 415,
+      "non_empty_records": 415,
       "missing_or_empty_records": 0,
       "completeness_percent": 100.0
     }
@@ -221,6 +221,10 @@
     {
       "date": "2026-12-26",
       "notice_count": 2
+    },
+    {
+      "date": "2026-12-27",
+      "notice_count": 1
     }
   ],
   "top_organizations": [
@@ -714,6 +718,16 @@
         },
         {
           "date": "2026-12-11",
+          "notice_count": 1
+        }
+      ]
+    },
+    {
+      "organization": "Consejo de Administración de la Sociedad",
+      "notice_count": 1,
+      "activity_by_date": [
+        {
+          "date": "2026-12-27",
           "notice_count": 1
         }
       ]
